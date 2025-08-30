@@ -1,0 +1,111 @@
+/* Orders Page Styles */
+.orders-page {
+  min-height: 100vh;
+}
+
+/* Staff Quick Stats */
+.staff-quick-stats {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.stat-item {
+  background: #f8f9fa;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #555;
+  font-weight: 500;
+  border: 1px solid #e9ecef;
+}
+
+/* Orders Container */
+.orders-container {
+  margin-bottom: 30px;
+}
+
+/* Orders Grid */
+.orders-grid {
+  display: grid;
+  gap: 20px;
+}
+
+/* Orders Summary */
+.orders-summary {
+  margin-top: 30px;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+}
+
+.summary-card h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.summary-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #007bff;
+}
+
+.stat-label {
+  color: #555;
+  font-weight: 500;
+}
+
+.stat-value {
+  color: #007bff;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .staff-quick-stats {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+  
+  .stat-item {
+    text-align: center;
+  }
+  
+  .summary-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .summary-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary-card {
+    padding: 15px;
+  }
+  
+  .summary-stat {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
